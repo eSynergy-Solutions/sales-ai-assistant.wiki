@@ -8,30 +8,7 @@ The full-stack architecture combines data processing, storage, and machine learn
 
 Overall, the doc knowledge AI assistant application aims to tap into collective knowledge and history to assist sales representatives in providing quick, informed, and personalized responses to customer questions and needs. The document discusses the architecture and components powering the solution to deliver next-generation conversational experiences.
 
-Project Structure
-Below is the project structure for Sales AI Assistant, providing an overview of the main components and their purpose:
 
-├── assets/                           # Media assets such as logos
-├── docs/                             # Documentation for the project
-├── scripts/                          # Maintenance and setup scripts
-├── src/                              # Contains all source code
-│   ├── sharepoint_bulk_ingestion/    # Module for SharePoint data ingestion into Astra DB
-│   │   ├── __init__.py               # Package initializer
-│   │   ├── sharepoint_integration.py # Main script for SharePoint document ingestion
-│   │   ├── requirements.txt          # Python package dependencies for this module
-│   │   └── Dockerfile                # Dockerfile for building this module's container
-│   ├── streamlit/                    # Streamlit app for displaying data insights
-│   │   ├── Dockerfile                # Dockerfile for Streamlit app
-│   │   ├── salesChat.py              # Main script for the Streamlit application
-│   │   └── requirements.txt          # Python package dependencies for the Streamlit module
-├── terraform/                        # Terraform configurations
-│   ├── terraform_infra/              # Infrastructure as code for setting up the environment
-│   └── terraform_deployment/         # Terraform scripts for deployment procedures
-├── tests/                            # Automated tests
-├── .gitignore                        # Specifies intentionally untracked files to ignore
-├── LICENSE                           # The license under which the project is made available
-├── README.md                         # Project overview, setup instructions, and guidelines
-└── setup.sh                          # Script to set up the project's environment (venv setup)
 Architecture Overview
 
 
