@@ -8,6 +8,22 @@ The full-stack architecture combines data processing, storage, and machine learn
 
 Overall, the doc knowledge AI assistant application aims to tap into collective knowledge and history to assist sales representatives in providing quick, informed, and personalized responses to customer questions and needs. The document discusses the architecture and components powering the solution to deliver next-generation conversational experiences.
 
+# Use Cases
+* Retrieving Case Studies - Sales and account managers can rapidly pull up relevant case studies, projects, and customer success stories by querying the system during a chat. This provides supporting proof for product capabilities.
+
+* Getting Project Details - When chatting with a customer about an ongoing or past project, sales can obtain specifics like timelines, milestones, and deliverables quickly without having to search across multiple systems.
+
+* Generating New Case Studies - The system can auto-generate draft case studies using an existing case study as a template, replacing names, stats, and other details as provided by the sales rep.
+
+* Improving Case Studies - User can ask the system for suggestions on improving a case study, such as adding more metrics, focusing on certain details, or clarifying the challenges faced.
+
+* Drafting Communications - The application can draft emails, chat messages, social media posts, etc. tailored for a customer based on past interactions and knowledge.
+
+* Generating Reports - Sales reps can ask for customized reports or comparisons across projects, campaigns, and other initiatives to extract key insights.
+
+* Analytics - The stored data can provide various analytics on campaigns, lead conversion rates, customer sentiment, conversational metrics, and more to inform strategy.
+
+In summary, the chatbot acts as an AI assistant to augment the sales rep's knowledge and productivity when engaging with customers. The data-driven responses reduce repetitive searching tasks while improving quality of interactions.
 
 # Architecture Overview
 
@@ -68,22 +84,7 @@ Fully managed Apache Cassandra compatible NoSQL database
 ### Provides document and graph data models
 Scales elastically while maintaining low latency
 Secure, resilient and highly available
-# Use Cases
-Retrieving Case Studies - Sales and account managers can rapidly pull up relevant case studies, projects, and customer success stories by querying the system during a chat. This provides supporting proof for product capabilities.
 
-Getting Project Details - When chatting with a customer about an ongoing or past project, sales can obtain specifics like timelines, milestones, and deliverables quickly without having to search across multiple systems.
-
-Generating New Case Studies - The system can auto-generate draft case studies using an existing case study as a template, replacing names, stats, and other details as provided by the sales rep.
-
-Improving Case Studies - User can ask the system for suggestions on improving a case study, such as adding more metrics, focusing on certain details, or clarifying the challenges faced.
-
-Drafting Communications - The application can draft emails, chat messages, social media posts, etc. tailored for a customer based on past interactions and knowledge.
-
-Generating Reports - Sales reps can ask for customized reports or comparisons across projects, campaigns, and other initiatives to extract key insights.
-
-Analytics - The stored data can provide various analytics on campaigns, lead conversion rates, customer sentiment, conversational metrics, and more to inform strategy.
-
-In summary, the chatbot acts as an AI assistant to augment the sales rep's knowledge and productivity when engaging with customers. The data-driven responses reduce repetitive searching tasks while improving quality of interactions.
 
 ## Additional Information
 The following are the further information about the tech stack used for the application.
