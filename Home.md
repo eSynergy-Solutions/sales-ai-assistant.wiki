@@ -9,12 +9,11 @@ The full-stack architecture combines data processing, storage, and machine learn
 Overall, the doc knowledge AI assistant application aims to tap into collective knowledge and history to assist sales representatives in providing quick, informed, and personalized responses to customer questions and needs. The document discusses the architecture and components powering the solution to deliver next-generation conversational experiences.
 
 
-Architecture Overview
+# Architecture Overview
 
+The Sales AI assistant application is built using a Retrieve-Augment Chatbot architecture with the following main components:
 
-# The Sales AI assistant application is built using a Retrieve-Augment Chatbot architecture with the following main components:
-
-esynergy documents hosted in Microsoft SharePoint
+* esynergy documents hosted in Microsoft SharePoint
 * Data preprocessing using Langchain Framework and Azure SaaS Services
 * Vector database search using AstraDB
 * AWS Bedrock for text embedding models
@@ -39,37 +38,34 @@ The raw SharePoint data in CSV/JSON/Doc/Docx/HTML/PDF formats (more formats supp
 ### AWS Bedrock Titan model creates dense vector embeddings
 ### AstraDB indexes vectors for fast nearest neighbor search
 ### Query Processing
-esynergy customized retrieval using MMR reranking
-Query augmentation techniques like paraphrasing
-Retrieved relevant document chunks from vector database
+### esynergy customized retrieval using MMR reranking
+### Query augmentation techniques like paraphrasing
+### Retrieved relevant document chunks from vector database
 ### Response Generation
-AWS Bedrock Claude2 generates responses for queries
-Fine-tuned for conversational response generation
+### AWS Bedrock Claude2 generates responses for queries
+### Fine-tuned for conversational response generation
 Contextual responses created from retrieved documents
 ### Deployment
-FastAPI framework for building API with Python
-Nginx web server for API deployment on AWS EC2
-Streamlit framework for building frontend
-Streamlit cloud for managed deployment of frontend app
-AWS GenAI Services
+### FastAPI framework for building API with Python
+### Nginx web server for API deployment on AWS EC2
+### Streamlit framework for building frontend
+### Streamlit cloud for managed deployment of frontend app
+### AWS GenAI Services
 [AWS Bedrock](https://aws.amazon.com/bedrock/)
 AWS Bedrock provides managed access to state-of-the-art models for text generation and embedding.
-
 [Titan Embeddings Model](https://docs.aws.amazon.com/bedrock/latest/userguide/titan-embedding-models.html)
-
-Dense vector embedding model for encoding text
+### Dense vector embedding model for encoding text
 Maps text strings to vectors in high-dimensional space
 Allows semantic similarity calculation via cosine distance
-Indexed in AstraDB for efficient nearest neighbor search
+### Indexed in AstraDB for efficient nearest neighbor search
 [Claude2 Language Model](https://aws.amazon.com/bedrock/claude/)
-
-Large conversational language model with 2.7B parameters
+### Large conversational language model with 2.7B parameters
 Fine-tuned on dialog data for natural responses
 Generates informed responses based on retrieved documents
-Integrated via Bedrock model APIs
+### Integrated via Bedrock model APIs
 [AstraDB](https://www.datastax.com/products/astra-db)
 Fully managed Apache Cassandra compatible NoSQL database
-Provides document and graph data models
+### Provides document and graph data models
 Scales elastically while maintaining low latency
 Secure, resilient and highly available
 # Use Cases
@@ -89,7 +85,7 @@ Analytics - The stored data can provide various analytics on campaigns, lead con
 
 In summary, the chatbot acts as an AI assistant to augment the sales rep's knowledge and productivity when engaging with customers. The data-driven responses reduce repetitive searching tasks while improving quality of interactions.
 
-Additional Information
+## Additional Information
 The following are the further information about the tech stack used for the application.
 
 [Langchain Framework](https://python.langchain.com/docs/get_started/introduction)
@@ -100,7 +96,7 @@ Recursive splitting to break documents into chunks
 Prepares data for vectorization
 Query Processing
 
-EsyNergy Custom Retrieval - Reranking and query augmentation techniques to optimize relevant document retrieval
+esynergy Custom Retrieval - Reranking and query augmentation techniques to optimize relevant document retrieval
 MMR - Algorithm for retrieving diverse set of relevant documents, balanced across topics/aspects
 Query Paraphrasing - Rewrites queries into additional variations to improve coverage
 [FastAPI](https://fastapi.tiangolo.com/)
